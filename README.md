@@ -2,8 +2,6 @@
 
 A PyTorch implementation of **Knowledge Distillation (KD)** for image classification on the Street View House Numbers (SVHN) dataset. This project compresses a deep **ResNet110** teacher network (~1.7M parameters) into a custom lightweight **TinyCNN** student network (~50K parameters), improving student accuracy by **+2.01 percentage points** over standard training.
 
-*Developed as part of the course "Kunstig intelligens værktøjer (AI Tools)" at the University of Southern Denmark (SDU), 2025.*
-
 ## Results
 
 Evaluated on the cropped 32×32 SVHN test set after 15 epochs:
